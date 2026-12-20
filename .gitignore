@@ -1,0 +1,24 @@
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Temporary review artifacts
+.review-originals/
+.sanitized-review/
+grid-*.png
+*.tmp
+*.bak
+*~
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
